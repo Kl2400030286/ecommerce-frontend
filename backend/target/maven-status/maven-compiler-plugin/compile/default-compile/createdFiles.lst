@@ -1,0 +1,12 @@
+com\peerreview\repository\UserRepository.class
+com\peerreview\entity\Group.class
+com\peerreview\repository\SubjectRepository.class
+com\peerreview\controller\SubjectController.class
+com\peerreview\dto\AuthResponse.class
+com\peerreview\config\WebConfig.class
+com\peerreview\repository\GroupRepository.class
+com\peerreview\entity\Subject.class
+com\peerreview\entity\User.class
+com\peerreview\dto\LoginRequest.class
+com\peerreview\PeerReviewApplication.class
+com\peerreview\controller\AuthController.class
